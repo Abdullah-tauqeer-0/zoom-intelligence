@@ -1,0 +1,22 @@
+{
+  "name": "zoom-intelligence",
+  "version": "1.0.0",
+  "description": "> **Automatically transcribe, summarize, and extract action items from Zoom meetings** using LangChain + LangGraph + FastAPI.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "next": "^14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.24",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.19"
+  }
+}
